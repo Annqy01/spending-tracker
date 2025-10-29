@@ -1,0 +1,155 @@
+
+body {
+  background-color: #f5f5f5;
+  font-family: system-ui, -apple-system, Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  background-color: #fff;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 10px;
+  padding: 20px 24px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  border: 1px solid #e9e9e9;
+}
+
+h1 {
+  font-size: 1.4rem;
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#expense-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+#description { grid-column: 1 / 3; }
+#category { grid-column: 1 / 2; }
+button[type="submit"] { grid-column: 2 / 3; }
+
+input, select, button {
+  font-size: 0.9rem;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #6a6aff;
+}
+
+button[type="submit"] {
+  background-color: #6a6aff;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+button[type="submit"]:hover {
+  background-color: #4f4fe0;
+}
+
+.breakdown {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.breakdown label {
+  grid-column: 1 / 3;
+  font-weight: 500;
+}
+
+#breakdown-category {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.breakdown-total {
+  text-align: right;
+  font-weight: 500;
+}
+
+#expense-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 1px solid #eee;
+  padding: 10px 12px;
+  font-size: 0.9rem;
+}
+
+.expense-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.expense-desc {
+  font-weight: 500;
+}
+
+.expense-meta {
+  color: #666;
+  font-size: 0.8rem;
+}
+
+.expense-amount {
+  font-weight: 600;
+  min-width: 70px;
+  text-align: right;
+}
+
+.delete-btn {
+  color: #999;
+  font-size: 0.75rem;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-top: 4px;
+  text-align: left;
+}
+
+.delete-btn:hover {
+  color: #333;
+  text-decoration: underline;
+}
+
+.total-row {
+  text-align: right;
+  margin-top: 1rem;
+  font-size: 1rem;
+}
